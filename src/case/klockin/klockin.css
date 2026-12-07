@@ -246,15 +246,16 @@ figcaption b { color: var(--ink); font-weight: 600; }
 .hiw p { color: rgba(255, 255, 255, 0.66); }
 .hiw .eyebrow { color: #a6e07e; }
 .hiw-track { height: 460vh; position: relative; margin-top: clamp(24px, 4vw, 48px); }
-.hiw-sticky { position: sticky; top: 0; height: 100svh; display: flex; align-items: center; padding: 72px var(--gut) 28px; }
-.hiw-grid { width: 100%; max-width: 1320px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(300px, 1fr); gap: clamp(24px, 3vw, 48px); align-items: center; }
-.hiw-stage-wrap { position: relative; }
+.hiw-sticky { position: sticky; top: 0; height: 100svh; display: flex; align-items: center; padding: 64px var(--gut) 20px; }
+/* the drawing takes all the height the screen has; the step column keeps its width */
+.hiw-grid { width: 100%; max-width: 1760px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) min(500px, 36vw); gap: clamp(24px, 3vw, 56px); align-items: center; }
+.hiw-stage-wrap { position: relative; display: flex; flex-direction: column; align-items: center; gap: 14px; }
 .hiw-stage {
-  max-height: calc(100svh - 140px); margin: 0 auto;
+  width: min(100%, calc((100svh - 140px) * 1.25)); aspect-ratio: 400 / 320; margin: 0 auto;
   --hairline-plate: #0e262a; --hairline-hi: #e9f5df; --hairline-edge: rgba(233, 245, 223, 0.78); --hairline-mid: rgba(233, 245, 223, 0.42); --hairline-lo: rgba(233, 245, 223, 0.12);
   --hairline-stroke: 1;
 }
-.hiw-hint { position: absolute; left: 0; bottom: -6px; margin: 0; font: 500 13px/1 var(--text); letter-spacing: 0.02em; color: #a6e07e !important; }
+.hiw-hint { display: inline-flex; align-items: center; margin: 0; padding: 10px 18px; border-radius: 99px; background: rgba(166, 224, 126, 0.08); box-shadow: inset 0 0 0 1px rgba(166, 224, 126, 0.25); font: 500 clamp(15px, 1.1vw, 17px)/1 var(--text); letter-spacing: 0.01em; color: #a6e07e !important; }
 .hiw-hint::before { content: ''; display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: #a6e07e; animation: hiw-blink 1.6s ease-in-out infinite; }
 @keyframes hiw-blink { 50% { opacity: 0.3; } }
 
@@ -350,11 +351,12 @@ figcaption b { color: var(--ink); font-weight: 600; }
   .timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 32px; }
   .hiw-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .hiw-sticky { align-items: flex-start; padding-top: 64px; }
-  .hiw-stage { max-height: 44svh; }
+  .hiw-stage { width: min(100%, calc(44svh * 1.25)); }
   .hiw-steps li:not(.on) { display: none; }
   .hiw-steps { margin-bottom: 10px; }
   .hiw-card { min-height: 0; padding: 14px; }
-  .hiw-hint { position: static; margin-top: 6px; }
+  .hiw-hint { padding: 8px 14px; font-size: 14px; }
+  .hiw-stage-wrap { gap: 8px; }
 }
 @media (max-width: 760px) {
   body { font-size: 16px; }
@@ -442,12 +444,12 @@ figcaption b { color: var(--ink); font-weight: 600; }
 .h-ex .b { font-weight: 700; } .h-ex .r { font-weight: 400; } .h-ex .l { font-weight: 300; }
 
 /* ---------------- subjects: each illustration on its own ---------------- */
-.subj-label { margin: 0 0 18px; font: 500 12px/1 var(--text); letter-spacing: 0.14em; text-transform: uppercase; color: #a6e07e; }
-.subj-grid + .subj-label { margin-top: clamp(40px, 5vw, 64px); }
-.subj-grid { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(8px, 1.2vw, 16px) 0; }
-.subj-grid li { flex: 0 0 calc(100% / 9); min-width: 0; }
-.subj-grid li { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 14px 8px 16px; border-radius: 22px; transition: background 0.4s var(--ease); }
-.subj-grid img { width: 100%; max-width: 160px; aspect-ratio: 1; object-fit: contain; transition: transform 0.6s var(--ease); }
+.subj-label { margin: 0 0 28px; text-align: center; font: 500 12px/1 var(--text); letter-spacing: 0.14em; text-transform: uppercase; color: #a6e07e; }
+.subj-grid + .subj-label { margin-top: clamp(64px, 7vw, 100px); }
+.subj-grid { list-style: none; margin: 0 auto; padding: 0; max-width: 1080px; display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(28px, 3.5vw, 52px) 0; }
+.subj-grid li { flex: 0 0 20%; min-width: 0; }
+.subj-grid li { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 18px clamp(10px, 1.6vw, 24px) 20px; border-radius: 22px; transition: background 0.4s var(--ease); }
+.subj-grid img { width: 100%; max-width: 150px; aspect-ratio: 1; object-fit: contain; transition: transform 0.6s var(--ease); }
 .subj-grid span { font: 500 13px/1.2 var(--text); color: rgba(255, 255, 255, 0.62); text-align: center; transition: color 0.3s; }
 .subj-grid li:hover { background: rgba(255, 255, 255, 0.05); }
 .subj-grid li:hover img { transform: translateY(-6px) scale(1.05); }
@@ -494,7 +496,7 @@ main > .vis + .closer { margin-top: 0; background: var(--vis-bg, #0a1719); }
 @media (max-width: 1024px) {
   .horizon { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 40px; }
   .hier { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .subj-grid li { flex-basis: calc(100% / 5); }
+  .subj-grid li { flex-basis: 25%; }
   .horizon::before { display: none; }
 }
 @media (max-width: 760px) {
@@ -641,3 +643,10 @@ main > .vis + .closer { margin-top: 0; background: var(--vis-bg, #0a1719); }
 .vis-head p:not(.eyebrow) { color: rgba(238, 245, 234, 0.72); }
 .vp-ui em { font-family: var(--text); }
 .vp > p, .vp h3 { text-shadow: 0 1px 14px rgba(0, 0, 0, 0.35); }
+
+/* bigger step text on wide screens; the card below keeps its size */
+@media (min-width: 1025px) {
+  .hiw-steps button { font-size: clamp(16px, 1.15vw, 19px); }
+  .hiw-steps .n { font-size: 13px; }
+  .hiw-steps li p { font-size: clamp(15px, 1vw, 17px); }
+}
