@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Klockin · Hitesh Pal</title>
+    <meta name="description" content="Klockin: a facial-recognition attendance system that runs on a venue's existing CCTV. Product design case study by Hitesh Pal, Founding Product and Visual Designer at Metafusion." />
+    <meta name="theme-color" content="#f6f2ef" />
+    <link rel="icon" type="image/png" href="/favicon-light.png" media="(prefers-color-scheme: light)" />
+    <link rel="icon" type="image/png" href="/favicon-dark.png" media="(prefers-color-scheme: dark)" />
+    <link rel="preconnect" href="https://framerusercontent.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,300;1,400&display=swap" rel="stylesheet" />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/bricolage-grotesque.woff2" crossorigin />
+    <link rel="preload" as="image" href="https://framerusercontent.com/images/Yd46Xryi1N1s6EvaOnsiRvDOx1o.webp?scale-down-to=2048" />
+  </head>
+  <body>
+    <nav class="top">
+      <a class="pill" href="/" aria-label="Back to Hitesh Pal's portfolio">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+        <span>Back to work</span>
+      </a>
+      <span class="top-note">Case study <b>02</b></span>
+    </nav>
+
+    <!-- ===================== HERO ===================== -->
+    <header class="hero">
+      <div class="hero-head">
+        <div class="rv in">
+          <p class="eyebrow">Klockin · Metafusion · 2025</p>
+          <h1>Attendance that <em>marks itself</em></h1>
+        </div>
+        <p class="hero-sub rv in">A facial-recognition attendance system that runs on the CCTV a campus or office already has. No queues, no roll calls, no proxies, no new hardware.</p>
+      </div>
+      <div class="hero-card">
+        <div class="hero-media" data-parallax="0.22">
+          <img src="https://framerusercontent.com/images/Yd46Xryi1N1s6EvaOnsiRvDOx1o.webp?scale-down-to=2048" alt="The Klockin onboarding screen on a laptop, on a soft green background" width="2400" height="1382" fetchpriority="high" />
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ===================== META ===================== -->
+      <section class="wrap meta-row">
+        <dl class="meta rv">
+          <div><dt>Company</dt><dd>Metafusion</dd></div>
+          <div><dt>Year</dt><dd>2025</dd></div>
+          <div><dt>Category</dt><dd>Product, UI/UX</dd></div>
+          <div><dt>My role</dt><dd>Founding Product &amp; Visual Designer</dd></div>
+          <div><dt>Team</dt><dd>Me, leading a team of 3</dd></div>
+          <div><dt>Timeline</dt><dd>2-week MVP, full system in 3 more weeks</dd></div>
+        </dl>
+        <p class="lede rv">Nobody asked for this product. I spotted the problem, designed the whole system and pitched it to the founders. It sold to five clients before the design was even finished.</p>
+      </section>
+
+      <!-- ===================== OVERVIEW ===================== -->
+      <section class="wrap text rv">
+        <p class="eyebrow">Project overview</p>
+        <h2>Turning surveillance tech into a <em>quiet</em> register</h2>
+        <p>Metafusion already had video analytics and facial recognition, built for surveillance and number-plate recognition. I saw that the same technology, pointed at the cameras a venue already owns, could take attendance on its own.</p>
+        <p>I researched the problem, mapped every role and edge case, wrote the UX documentation and pitched the full vision to the founders. A week later the product had been sold to five clients. I was given two weeks and a team of three to design the MVP, and it went to development straight after.</p>
+      </section>
+      <figure class="wrap-wide media-card rv">
+        <img src="https://framerusercontent.com/images/8Y67u36K6xYjPAp3RrsLMVZ5Ic.webp?scale-down-to=2048" alt="A packed lecture hall, with a few students highlighted in green as the system recognises them" width="2560" height="1440" loading="lazy" />
+      </figure>
+
+      <!-- ===================== PROBLEM / MISSION ===================== -->
+      <section class="wrap text rv">
+        <p class="eyebrow">The problem</p>
+        <h2 class="quote">"Ten to twenty minutes of every lecture, gone to <em>roll call</em>."</h2>
+        <p>At my own college, attendance was taken by hand in classes of 100+ students. It ate 10 to 20 minutes of lecture time and left plenty of room for proxies. In India, falling below the attendance threshold can bar a student from final exams, so this was never a small annoyance.</p>
+        <p>The usual fixes, fingerprint scanners and RFID cards, need hardware in every room and still create queues. In offices, attendance errors flow straight into payroll and performance reviews. Yet the cameras were already on every ceiling.</p>
+      </section>
+      <section class="wrap mission rv">
+        <p class="eyebrow">The mission</p>
+        <p class="mission-line">Make attendance invisible: no queues, no roll calls, no proxies, no new hardware. Just accurate data, running quietly in the background, that the right people can trust.</p>
+      </section>
+
+      <!-- ===================== RESEARCH ===================== -->
+      <section class="wrap text rv">
+        <p class="eyebrow">User research</p>
+        <h2>Four people, <em>one</em> broken register</h2>
+        <p>Attendance pain looks different depending on where you sit. I spoke with real students and frustrated employees, and read articles on falling attendance and studies on how easily paper registers can be edited. Four people came out of it, from the person being marked to the person relying on that data months later.</p>
+      </section>
+      <div class="wrap-wide personas rv">
+        <div class="pt-list" role="tablist" aria-label="Personas"><button class="pt" role="tab" aria-selected="true" data-i="0"><b>Aditi Sharma</b><span>20 · Undergraduate</span></button><button class="pt" role="tab" aria-selected="false" data-i="1"><b>Prof. Rakesh Menon</b><span>45 · Lecturer</span></button><button class="pt" role="tab" aria-selected="false" data-i="2"><b>Karan Verma</b><span>29 · Enterprise staff</span></button><button class="pt" role="tab" aria-selected="false" data-i="3"><b>Priya Nair</b><span>34 · HR manager</span></button></div>
+        <div class="pp-stage">
+          <div class="pp on" role="tabpanel" data-i="0">
+            <img src="https://framerusercontent.com/images/aYgJjec2V5Ru3o5i9WmfyhZBWEQ.webp?scale-down-to=800" alt="Aditi Sharma" width="1000" height="709" loading="lazy" />
+            <div class="pp-body">
+              <blockquote>"I'm standing in line to prove I showed up, while someone who didn't even come gets marked present in two seconds."</blockquote>
+              <dl><div><dt>Context</dt><dd>Attends 6+ classes a day across rooms with fingerprint scanners or RFID punches at the door.</dd></div><div><dt>Goal</dt><dd>Get marked present quickly and accurately, without losing class time.</dd></div><div><dt>Pain</dt><dd>Queues to punch in before every class, while a friend's proxy gets someone marked present in seconds.</dd></div></dl>
+            </div>
+          </div>
+          <div class="pp" role="tabpanel" data-i="1" hidden>
+            <img src="https://framerusercontent.com/images/nC88jdi7WgG21k6MR6GpH4Zi2ZI.webp?scale-down-to=800" alt="Prof. Rakesh Menon" width="1000" height="562" loading="lazy" />
+            <div class="pp-body">
+              <blockquote>"By the third roll call of the day, I've said more names than actual lecture content."</blockquote>
+              <dl><div><dt>Context</dt><dd>Teaches several large sections a day, each starting with a roll call.</dd></div><div><dt>Goal</dt><dd>Spend class time teaching, not administrating.</dd></div><div><dt>Pain</dt><dd>Calling out 100+ names every session, losing 10 to 20 minutes he can't get back.</dd></div></dl>
+            </div>
+          </div>
+          <div class="pp" role="tabpanel" data-i="2" hidden>
+            <img src="https://framerusercontent.com/images/FCleCICcNmEUe0CDDM6bPOPwWQ.webp?scale-down-to=800" alt="Karan Verma" width="1000" height="1000" loading="lazy" />
+            <div class="pp-body">
+              <blockquote>"If the system gets my hours wrong, it's not just annoying, it's my paycheck."</blockquote>
+              <dl><div><dt>Context</dt><dd>Clocks in and out every day on the office's biometric or RFID system.</dd></div><div><dt>Goal</dt><dd>A fast, accurate clock-in that reflects his real hours.</dd></div><div><dt>Pain</dt><dd>The same queues and buddy punching as students, except his pay and performance record are at stake.</dd></div></dl>
+            </div>
+          </div>
+          <div class="pp" role="tabpanel" data-i="3" hidden>
+            <img src="https://framerusercontent.com/images/ojQXxE8Noakovz2ImvFtUaVDUw.webp?scale-down-to=800" alt="Priya Nair" width="1000" height="571" loading="lazy" />
+            <div class="pp-body">
+              <blockquote>"I need one number I can trust, not five reports I have to reconcile myself."</blockquote>
+              <dl><div><dt>Context</dt><dd>Pulls attendance every cycle for payroll and performance reports.</dd></div><div><dt>Goal</dt><dd>Attendance data she can trust and use straight away.</dd></div><div><dt>Pain</dt><dd>Hours spent reconciling records from several systems, with no single source of truth.</dd></div></dl>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===================== HOW IT WORKS (living Hairline drawing, driven by scroll) ===================== -->
+      <section class="hiw" id="how-it-works" aria-label="How Klockin works">
+        <div class="wrap text hiw-intro rv">
+          <p class="eyebrow">How it works</p>
+          <h2>Where the camera meets <em>the software</em></h2>
+          <p>Scroll through a live model of a classroom. The drawing keeps running at every step, and you can play with it.</p>
+        </div>
+        <div class="hiw-track">
+          <div class="hiw-sticky">
+            <div class="hiw-grid">
+              <div class="hiw-stage-wrap">
+                <div class="hiw-stage" id="hiw-stage" role="img" aria-label="An isometric classroom with a CCTV camera above the door, recognising people as they come and go"></div>
+                <p class="hiw-hint" id="hiw-hint">Click the door to send someone in</p>
+              </div>
+              <div class="hiw-side">
+                <ol class="hiw-steps" id="hiw-steps">
+                  <li data-step="0">
+                    <button type="button"><span class="n">01</span><span class="t">Detect at the door</span></button>
+                    <p>The camera already above the door watches everyone who walks through. It follows each person, frames their face and matches it against the faces enrolled in Klockin.</p>
+                  </li>
+                  <li data-step="1">
+                    <button type="button"><span class="n">02</span><span class="t">Place them in the session</span></button>
+                    <p>Each match is tied to the room and the session running in it. People walk to their seats while Klockin counts who is in.</p>
+                  </li>
+                  <li data-step="2">
+                    <button type="button"><span class="n">03</span><span class="t">Log every in and out</span></button>
+                    <p>Attendance is not one check-in. Every pass under the camera becomes a timestamped IN or OUT, and time in the room adds up against the session's threshold.</p>
+                  </li>
+                  <li data-step="3">
+                    <button type="button"><span class="n">04</span><span class="t">Review and approve</span></button>
+                    <p>Open anyone's record to see their time against the threshold, then approve or reject it before it reaches reports or payroll.</p>
+                  </li>
+                </ol>
+                <div class="hiw-card" id="hiw-card" aria-live="polite"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== ROLES ===================== -->
+      <section class="wrap text rv">
+        <p class="eyebrow">Role architecture</p>
+        <h2>The right data for the <em>right</em> people</h2>
+        <p>Attendance decides exam eligibility and feeds payroll, so who sees and controls it matters. I designed a hierarchy of four client roles plus a hidden tier for Metafusion itself. The MVP shipped with two of them, and the rest followed three weeks later.</p>
+      </section>
+      <ol class="wrap roles rv">
+        <li class="hidden-tier"><span class="role">Metafusion</span><span class="note">Hidden tier. Updates the system, recovers data after a loss and sets limits based on the client's plan.</span></li>
+        <li class="mvp"><span class="role">Super Admin</span><span class="chip">In the MVP</span></li>
+        <li><span class="role">Admin</span></li>
+        <li><span class="role">Moderator</span></li>
+        <li class="mvp"><span class="role">Viewer <small>(end user)</small></span><span class="chip">In the MVP</span></li>
+      </ol>
+
+      <!-- ===================== TIMELINE ===================== -->
+      <section class="wrap text rv">
+        <p class="eyebrow">Delivery</p>
+        <h2>From a pitch to a product in <em>five</em> weeks</h2>
+      </section>
+      <ol class="wrap-wide timeline rv">
+        <li><b>Pitch</b><span>Research, role architecture and two case studies, presented to the founders.</span></li>
+        <li><b>Sold</b><span>A week later, five clients had bought the beta before the design was finished.</span></li>
+        <li><b>2 weeks</b><span>I led a team of three to design the MVP, then handed it to development.</span></li>
+        <li><b>+3 weeks</b><span>The full system: all five role tiers designed and complete.</span></li>
+      </ol>
+      <p class="wrap names rv">It was born as <s>Faccia</s>, a name that turned out to be taken. It ran as <s>FRAM</s> (Facial Recognition Attendance Management) for a while, and launched as <b>Klockin</b>.</p>
+
+      <!-- ===================== THE MVP ===================== -->
+      <section class="wrap text rv">
+        <p class="eyebrow">The MVP</p>
+        <h2>Set up a whole <em>term</em> in one go</h2>
+        <p>The MVP shipped for two users: the Super Admin who runs the organisation, and the person being counted. Around face recognition, it covered the everyday basics an institution or an office runs on.</p>
+      </section>
+      <ul class="wrap-wide mvp-grid">
+        <li class="rv" style="--d:0"><img src="/case/klockin/icons/schedule.webp" alt="" width="56" height="56" loading="lazy" /><h3>The Counter</h3><p>A schedule or timetable shaped to how each organisation works. Plan a week, a month or a whole year at once.</p></li>
+        <li class="rv" style="--d:1"><img src="/case/klockin/icons/cctv.webp" alt="" width="56" height="56" loading="lazy" /><h3>The cameras you already have</h3><p>Onboard the CCTV already installed and use its feed to run attendance. No new hardware.</p></li>
+        <li class="rv" style="--d:2"><img src="/case/klockin/icons/people-data.webp" alt="" width="56" height="56" loading="lazy" /><h3>A database per group</h3><p>Separate records for every batch, class or team, so each one is managed on its own.</p></li>
+        <li class="rv" style="--d:3"><img src="/case/klockin/icons/log.webp" alt="" width="56" height="56" loading="lazy" /><h3>Disputes and concerns</h3><p>Anyone can raise a dispute about a record, and it is resolved inside the product.</p></li>
+        <li class="rv" style="--d:4"><img src="/case/klockin/icons/report.webp" alt="" width="56" height="56" loading="lazy" /><h3>Profiles and marksheets</h3><p>People manage their own profile and photos, and see their marksheets in the same place.</p></li>
+        <li class="rv" style="--d:5"><img src="/case/klockin/icons/documents.webp" alt="" width="56" height="56" loading="lazy" /><h3>Documents in one place</h3><p>Certificates, letters and records stored with the person they belong to.</p></li>
+      </ul>
+
+      <!-- ===================== THE PRODUCT ===================== -->
+      <div class="zone zone-light">
+        <section class="wrap text rv">
+          <p class="eyebrow">The product</p>
+          <h2>Clean, calm and built for <em>dense</em> data</h2>
+          <p>Klockin serves two worlds with one system. Students get schedules, meetings and assignments. Employees get meetings, tasks and payroll. Both sit on the same dashboard, logs and reports.</p>
+        </section>
+
+        <figure class="wrap-wide shot-pair rv">
+          <img src="/case/klockin/login.webp" alt="Klockin login screen" width="1440" height="900" loading="lazy" />
+          <img src="/case/klockin/profile-face.webp" alt="Onboarding: uploading face images for recognition" width="1440" height="900" loading="lazy" />
+          <figcaption><b>Onboarding.</b> Sign in, complete a profile and register a face from a few angles, so the cameras can recognise you.</figcaption>
+        </figure>
+
+        <figure class="wrap-wide shot rv">
+          <img src="/case/klockin/dashboard.webp" alt="Klockin dashboard with attendance insights and charts" width="1440" height="900" loading="lazy" />
+          <figcaption><b>Dashboard.</b> The day's analytics at a glance: attendance insights, trends and quick access to everything else.</figcaption>
+        </figure>
+
+        <figure class="wrap-wide shot-pair rv">
+          <img src="/case/klockin/cameras.webp" alt="Camera onboarding: a grid of camera feeds being configured" width="1800" height="1012" loading="lazy" />
+          <img src="/case/klockin/zones.webp" alt="Zones window for creating zones in the organisation" width="1600" height="1000" loading="lazy" />
+          <figcaption><b>Cameras and zones.</b> Connect the existing cameras, then group them into zones such as a hall, a floor or an entrance.</figcaption>
+        </figure>
+
+        <figure class="wrap-wide shot rv">
+          <img src="/case/klockin/counter-data.webp" alt="Counter window with completed sessions and attendance charts" width="1600" height="1000" loading="lazy" />
+          <figcaption><b>Counters and sessions.</b> Schedule a session for a zone, then watch attendance build up, with past data a click away.</figcaption>
+        </figure>
+
+        <figure class="wrap-wide shot-pair rv">
+          <img src="/case/klockin/event-create.webp" alt="Creating an event: name, zone, time and attendance threshold" width="1600" height="709" loading="lazy" />
+          <img src="/case/klockin/events-report.webp" alt="Events list with a prompt to generate a report" width="1440" height="900" loading="lazy" />
+          <figcaption><b>Events and thresholds.</b> Every event has a zone, a time window and a presence threshold, so attendance is time in the room, not a single sighting.</figcaption>
+        </figure>
+
+        <figure class="wrap-wide shot-pair rv">
+          <img src="/case/klockin/person-photos.webp" alt="A person's profile with their attendance calendar and recognised photos" width="1440" height="900" loading="lazy" />
+          <img src="/case/klockin/person-changes.webp" alt="A person's profile with attendance change requests" width="1440" height="900" loading="lazy" />
+          <figcaption><b>People.</b> Each profile keeps an attendance calendar, the photos the cameras matched and any requested changes, for review.</figcaption>
+        </figure>
+
+        <figure class="wrap-wide shot rv">
+          <img src="/case/klockin/report.webp" alt="Generate report screen with filters and a list of generated reports" width="1440" height="900" loading="lazy" />
+          <figcaption><b>Reports.</b> Filter by department, date and person, then generate and download, ready for academics or payroll.</figcaption>
+        </figure>
+      </div>
+
+      <!-- ===================== DESIGN SYSTEM ===================== -->
+      <section class="wrap text rv">
+        <p class="eyebrow">Design system</p>
+        <h2>Green for <em>present</em>, calm for everything else</h2>
+        <p>A structured, no-nonsense B2B identity. One confident green carries the brand and marks presence, a deep teal grounds the interface, and greys keep dense tables quiet. Click a colour to copy its hex.</p>
+      </section>
+      <div class="wrap-wide swatches rv">
+        <button class="sw" data-hex="#66B037" style="--s:#66B037"><span>Primary</span><b>#66B037</b><small>Brand, presence</small><i>Copied</i></button>
+        <button class="sw" data-hex="#0E262A" style="--s:#0E262A"><span>Primary</span><b>#0E262A</b><small>Text, depth</small><i>Copied</i></button>
+        <button class="sw ink" data-hex="#FFC300" style="--s:#FFC300"><span>Accent</span><b>#FFC300</b><small>Alerts, attention</small><i>Copied</i></button>
+        <button class="sw" data-hex="#696969" style="--s:#696969"><span>Neutral</span><b>#696969</b><small>Secondary text</small><i>Copied</i></button>
+        <button class="sw ink" data-hex="#F2F3EE" style="--s:#F2F3EE"><span>Neutral</span><b>#F2F3EE</b><small>Surfaces</small><i>Copied</i></button>
+      </div>
+
+      <section class="wrap-wide typo rv">
+        <div class="typo-grid">
+          <div class="typo-text">
+            <h3 class="subhead">Typography</h3>
+            <p><b>Sofia Pro</b> supports Klockin's structured, no-nonsense B2B identity. Its geometric letterforms and even strokes bring precision to an interface full of institutional data, and its range of weights keeps a clear hierarchy across dense dashboards, tables and admin panels.</p>
+            <div class="glyphs" aria-label="Character set">
+              <p>0123456789</p>
+              <p>ABCDEFGHIJKLMNOPQRSTUVWXYZ</p>
+              <p>abcdefghijklmnopqrstuvwxyz</p>
+              <p>!@#$%^&amp;*()-=.?,'[]{}</p>
+            </div>
+          </div>
+          <div class="weights" aria-label="Weights: thin, light, regular, bold">
+            <div class="wcard" style="--i:0;--w:150"><span>Thin</span><b>a</b></div>
+            <div class="wcard" style="--i:1;--w:300"><span>Light</span><b>a</b></div>
+            <div class="wcard" style="--i:2;--w:400"><span>Regular</span><b>a</b></div>
+            <div class="wcard" style="--i:3;--w:700"><span>Bold</span><b>a</b></div>
+          </div>
+        </div>
+        <div class="hier">
+          <div class="h-ex" style="--d:0"><p class="h-h b">Heading is Bold</p><p class="h-s r">Subheading is Regular</p><p class="h-b l">Body is Light. Every face at the door is matched against the people enrolled for that room.</p></div>
+          <div class="h-ex" style="--d:1"><p class="h-h l">Heading is Light</p><p class="h-s b">Subheading is Bold</p><p class="h-b r">Body is Regular. Reports filter by department, date and person, ready for payroll.</p></div>
+          <div class="h-ex" style="--d:2"><p class="h-h l">Heading is Light</p><p class="h-b r">Body is Regular. Cameras group into zones, so a hall, a floor or an entrance can each run their own schedule.</p></div>
+          <div class="h-ex" style="--d:3"><p class="h-h b">Heading is Bold</p><p class="h-b r">Body is Regular. Every pass becomes a timed IN or OUT, so attendance is time in the room.</p></div>
+        </div>
+      </section>
+
+      <section class="wrap-wide icons rv">
+        <div class="icons-head">
+          <div>
+            <h3 class="subhead">Icons</h3>
+            <p>A custom set of 36 icons for every part of the product, from cameras and zones to people, reports and payroll. Two greens only: the deep one draws the shape, the bright one marks what matters.</p>
+          </div>
+          <div class="ic-filter" role="group" aria-label="Filter icons">
+            <button class="on" data-g="all">All</button><button data-g="cameras">Cameras</button><button data-g="places">Places</button><button data-g="people">People</button><button data-g="data">Data</button>
+          </div>
+        </div>
+        <ul class="ic-grid"><li data-g="cameras"><img src="/case/klockin/icons/cctv.webp" alt="" width="72" height="72" loading="lazy" /><span>CCTV</span></li><li data-g="cameras"><img src="/case/klockin/icons/camera.webp" alt="" width="72" height="72" loading="lazy" /><span>Camera</span></li><li data-g="cameras"><img src="/case/klockin/icons/no-preview.webp" alt="" width="72" height="72" loading="lazy" /><span>No preview</span></li><li data-g="cameras"><img src="/case/klockin/icons/camera-not-found.webp" alt="" width="72" height="72" loading="lazy" /><span>Camera not found</span></li><li data-g="cameras"><img src="/case/klockin/icons/camera-alert.webp" alt="" width="72" height="72" loading="lazy" /><span>Camera error</span></li><li data-g="cameras"><img src="/case/klockin/icons/live.webp" alt="" width="72" height="72" loading="lazy" /><span>Live</span></li><li data-g="cameras"><img src="/case/klockin/icons/recording.webp" alt="" width="72" height="72" loading="lazy" /><span>Recording</span></li><li data-g="places"><img src="/case/klockin/icons/zone.webp" alt="" width="72" height="72" loading="lazy" /><span>Zone</span></li><li data-g="places"><img src="/case/klockin/icons/zone-defined.webp" alt="" width="72" height="72" loading="lazy" /><span>Zone defined</span></li><li data-g="places"><img src="/case/klockin/icons/no-zone.webp" alt="" width="72" height="72" loading="lazy" /><span>No zone</span></li><li data-g="places"><img src="/case/klockin/icons/entry.webp" alt="" width="72" height="72" loading="lazy" /><span>Entry</span></li><li data-g="places"><img src="/case/klockin/icons/exit.webp" alt="" width="72" height="72" loading="lazy" /><span>Exit</span></li><li data-g="places"><img src="/case/klockin/icons/home.webp" alt="" width="72" height="72" loading="lazy" /><span>Home</span></li><li data-g="places"><img src="/case/klockin/icons/campus.webp" alt="" width="72" height="72" loading="lazy" /><span>Campus</span></li><li data-g="places"><img src="/case/klockin/icons/classroom.webp" alt="" width="72" height="72" loading="lazy" /><span>Classroom</span></li><li data-g="people"><img src="/case/klockin/icons/people.webp" alt="" width="72" height="72" loading="lazy" /><span>People</span></li><li data-g="people"><img src="/case/klockin/icons/add-user.webp" alt="" width="72" height="72" loading="lazy" /><span>Add user</span></li><li data-g="people"><img src="/case/klockin/icons/create-profile.webp" alt="" width="72" height="72" loading="lazy" /><span>Create profile</span></li><li data-g="people"><img src="/case/klockin/icons/administrator.webp" alt="" width="72" height="72" loading="lazy" /><span>Administrator</span></li><li data-g="people"><img src="/case/klockin/icons/professor.webp" alt="" width="72" height="72" loading="lazy" /><span>Professor</span></li><li data-g="people"><img src="/case/klockin/icons/teacher.webp" alt="" width="72" height="72" loading="lazy" /><span>Teacher</span></li><li data-g="people"><img src="/case/klockin/icons/students.webp" alt="" width="72" height="72" loading="lazy" /><span>Students</span></li><li data-g="people"><img src="/case/klockin/icons/lab-assistant.webp" alt="" width="72" height="72" loading="lazy" /><span>Lab assistant</span></li><li data-g="people"><img src="/case/klockin/icons/people-data.webp" alt="" width="72" height="72" loading="lazy" /><span>People data</span></li><li data-g="data"><img src="/case/klockin/icons/dashboard.webp" alt="" width="72" height="72" loading="lazy" /><span>Dashboard</span></li><li data-g="data"><img src="/case/klockin/icons/insights.webp" alt="" width="72" height="72" loading="lazy" /><span>Insights</span></li><li data-g="data"><img src="/case/klockin/icons/report.webp" alt="" width="72" height="72" loading="lazy" /><span>Report</span></li><li data-g="data"><img src="/case/klockin/icons/log.webp" alt="" width="72" height="72" loading="lazy" /><span>Log</span></li><li data-g="data"><img src="/case/klockin/icons/documents.webp" alt="" width="72" height="72" loading="lazy" /><span>Documents</span></li><li data-g="data"><img src="/case/klockin/icons/calendar.webp" alt="" width="72" height="72" loading="lazy" /><span>Calendar</span></li><li data-g="data"><img src="/case/klockin/icons/schedule.webp" alt="" width="72" height="72" loading="lazy" /><span>Schedule</span></li><li data-g="data"><img src="/case/klockin/icons/notifications.webp" alt="" width="72" height="72" loading="lazy" /><span>Notifications</span></li><li data-g="data"><img src="/case/klockin/icons/department.webp" alt="" width="72" height="72" loading="lazy" /><span>Department</span></li><li data-g="data"><img src="/case/klockin/icons/create-department.webp" alt="" width="72" height="72" loading="lazy" /><span>New department</span></li><li data-g="data"><img src="/case/klockin/icons/edit.webp" alt="" width="72" height="72" loading="lazy" /><span>Edit</span></li><li data-g="data"><img src="/case/klockin/icons/trash.webp" alt="" width="72" height="72" loading="lazy" /><span>Trash</span></li></ul>
+      </section>
+
+      <div class="zone zone-graphite">
+        <section class="wrap text rv">
+          <p class="eyebrow">Illustrations</p>
+          <h2>A subject for every <em>class</em></h2>
+          <p>An isometric illustration for each subject and department, so a timetable full of sessions stays easy to scan at a glance.</p>
+        </section>
+        <div class="wrap-wide subj rv">
+          <p class="subj-label">Schools and colleges</p>
+          <ul class="subj-grid"><li><img src="/case/klockin/subjects/mathematics.webp" alt="" width="240" height="240" loading="lazy" /><span>Mathematics</span></li><li><img src="/case/klockin/subjects/chemistry.webp" alt="" width="240" height="240" loading="lazy" /><span>Chemistry</span></li><li><img src="/case/klockin/subjects/physics.webp" alt="" width="240" height="240" loading="lazy" /><span>Physics</span></li><li><img src="/case/klockin/subjects/biology.webp" alt="" width="240" height="240" loading="lazy" /><span>Biology</span></li><li><img src="/case/klockin/subjects/geography.webp" alt="" width="240" height="240" loading="lazy" /><span>Geography</span></li><li><img src="/case/klockin/subjects/history.webp" alt="" width="240" height="240" loading="lazy" /><span>History</span></li><li><img src="/case/klockin/subjects/language.webp" alt="" width="240" height="240" loading="lazy" /><span>Language</span></li><li><img src="/case/klockin/subjects/literature.webp" alt="" width="240" height="240" loading="lazy" /><span>Literature</span></li><li><img src="/case/klockin/subjects/physical-education.webp" alt="" width="240" height="240" loading="lazy" /><span>Physical education</span></li></ul>
+          <p class="subj-label">Engineering</p>
+          <ul class="subj-grid"><li><img src="/case/klockin/subjects/computer-science.webp" alt="" width="240" height="240" loading="lazy" /><span>Computer science</span></li><li><img src="/case/klockin/subjects/electronics.webp" alt="" width="240" height="240" loading="lazy" /><span>Electronics</span></li><li><img src="/case/klockin/subjects/artificial-intelligence.webp" alt="" width="240" height="240" loading="lazy" /><span>Artificial intelligence</span></li><li><img src="/case/klockin/subjects/aerospace.webp" alt="" width="240" height="240" loading="lazy" /><span>Aerospace</span></li><li><img src="/case/klockin/subjects/chemical.webp" alt="" width="240" height="240" loading="lazy" /><span>Chemical</span></li><li><img src="/case/klockin/subjects/biochemistry.webp" alt="" width="240" height="240" loading="lazy" /><span>Biochemistry</span></li><li><img src="/case/klockin/subjects/engineering-physics.webp" alt="" width="240" height="240" loading="lazy" /><span>Engineering physics</span></li></ul>
+        </div>
+      </div>
+
+      <!-- ===================== WHAT CAME NEXT ===================== -->
+      <section class="wrap text rv">
+        <p class="eyebrow">What came next</p>
+        <h2>Clients asked for <em>more</em></h2>
+        <p>Once the beta was in use, the feedback was about reach, not fixes. Clients wanted to manage fees inside Klockin, and to bring all of an institution's people into it, faculty and staff as well as students.</p>
+        <p>The lesson I took with me: I designed all five roles before validating any of them, but the MVP needed only two. Now I design the smallest useful version first and phase in the rest.</p>
+      </section>
+
+      <!-- ===================== VISION, FUTURE SCOPE AND GOALS ===================== -->
+      <section class="zone vis" id="vision" aria-label="Vision and future scope">
+        <div class="wrap vis-head rv">
+          <p class="eyebrow">Vision and future scope</p>
+          <h2>From an attendance tool to the <em>system</em> an institution runs on</h2>
+          <p>Today Klockin is a facial recognition attendance system. I designed it to grow into a platform that schools, colleges and companies plug into their own systems, with attendance as the data everything else builds on.</p>
+        </div>
+        <div class="vis-pin">
+          <div class="vis-sticky">
+        <div class="vis-tabs" role="tablist" aria-label="Future scope"><button class="vt on" role="tab" aria-selected="true" data-g="0"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg><span>For institutes</span><i class="vt-bar"><b></b></i></button><button class="vt" role="tab" aria-selected="false" data-g="1"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 13h18"/></svg><span>For companies</span><i class="vt-bar"><b></b></i></button><button class="vt" role="tab" aria-selected="false" data-g="2"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>Why it wins</span><i class="vt-bar"><b></b></i></button></div>
+        <div class="vis-track">
+          <article class="vp" data-g="0" style="--bg:url(/case/klockin/paint/moss.webp)">
+            <h3>Notices and schedules</h3>
+            <p>Post a notice once and every student sees it, next to a timetable planned weeks ahead.</p>
+            <div class="vp-ui" aria-hidden="true"><div class="u-h"><b>Notices</b><span class="u-chip">3 new</span></div><div class="u-row"><i class="u-dot"></i><span>Mid-term timetable is out</span><em>2h</em></div><div class="u-row"><i class="u-dot"></i><span>Library closed on Friday</span><em>1d</em></div><div class="u-row"><i class="u-dot"></i><span>Sports day: register by 12 Dec</span><em>3d</em></div><div class="u-week"><span>Mon</span><span>Tue</span><span class="on">Wed</span><span>Thu</span><span>Fri</span></div></div>
+          </article>
+          <article class="vp" data-g="0" style="--bg:url(/case/klockin/paint/amber.webp)">
+            <h3>Fees, paid in the app</h3>
+            <p>An integrated payment gateway, so fees are paid where attendance and marks already live.</p>
+            <div class="vp-ui" aria-hidden="true"><div class="u-h"><b>Term 2 fees</b><span class="u-chip warn">Due 15 Jan</span></div><div class="u-big">₹48,500</div><div class="u-row"><span>Tuition</span><em>₹42,000</em></div><div class="u-row"><span>Lab</span><em>₹4,500</em></div><div class="u-row"><span>Library</span><em>₹2,000</em></div><div class="u-btn">Pay now</div></div>
+          </article>
+          <article class="vp" data-g="0" style="--bg:url(/case/klockin/paint/lime.webp)">
+            <h3>Marks, progress and the year</h3>
+            <p>Marks, assignments, disputes and the yearly calendar, in one place for every student.</p>
+            <div class="vp-ui" aria-hidden="true"><div class="u-h"><b>Aditi Sharma</b><span class="u-sub">Semester 3</span></div><div class="u-bar"><span>Attendance</span><i><b style="width:86%"></b></i><em>86%</em></div><div class="u-bar"><span>Maths</span><i><b style="width:82%"></b></i><em>82</em></div><div class="u-bar"><span>Physics</span><i><b style="width:74%"></b></i><em>74</em></div><div class="u-bar"><span>Chemistry</span><i><b style="width:91%"></b></i><em>91</em></div><div class="u-note">Next: Physics lab exam, 18 Dec</div></div>
+          </article>
+          <article class="vp" data-g="0" style="--bg:url(/case/klockin/paint/tide.webp)">
+            <h3>Ask, and it gets done</h3>
+            <p>Built-in NLP search and agentic AI across every campus, so organising becomes a sentence.</p>
+            <div class="vp-ui" aria-hidden="true"><div class="u-search">Who missed three labs this week?</div><div class="u-answer"><b>4 students</b> across 2 campuses</div><div class="u-avs"><i>KV</i><i>NR</i><i>SK</i><i>DM</i></div><div class="u-btn ghost">Draft a note to their mentors</div></div>
+          </article>
+          <article class="vp" data-g="1" style="--bg:url(/case/klockin/paint/moss.webp)">
+            <h3>Attendance becomes payroll</h3>
+            <p>Attendance and performance already live in Klockin, so salaries can go out on their own every month.</p>
+            <div class="vp-ui" aria-hidden="true"><div class="u-h"><b>December payroll</b><span class="u-chip">Scheduled</span></div><div class="u-row"><span>Days present</span><em>21 of 22</em></div><div class="u-row"><span>Overtime</span><em>6 h</em></div><div class="u-row"><span>Performance bonus</span><em>₹4,000</em></div><div class="u-total"><span>Net pay</span><b>₹86,400</b></div><div class="u-note">Pays out automatically on 1 Jan</div></div>
+          </article>
+          <article class="vp" data-g="1" style="--bg:url(/case/klockin/paint/sage.webp)">
+            <h3>KPIs, tasks and goals</h3>
+            <p>Targets, tasks and disputes sit next to attendance, instead of in a separate tool.</p>
+            <div class="vp-ui" aria-hidden="true"><div class="u-h"><b>My goals</b><span class="u-sub">Q4</span></div><div class="u-bar"><span>Onboarding revamp</span><i><b style="width:72%"></b></i><em>72%</em></div><div class="u-bar"><span>Support tickets</span><i><b style="width:75%"></b></i><em>9/12</em></div><div class="u-bar"><span>Design reviews</span><i><b style="width:40%"></b></i><em>2/5</em></div><div class="u-note">Dispute: missed punch on 12 Nov, approved</div></div>
+          </article>
+          <article class="vp" data-g="1" style="--bg:url(/case/klockin/paint/slate.webp)">
+            <h3>Hire once, post everywhere</h3>
+            <p>Create an opening once and it shows up on LinkedIn and every other job portal at the same time.</p>
+            <div class="vp-ui" aria-hidden="true"><div class="u-h"><b>Product Designer</b><span class="u-sub">Gurugram</span></div><div class="u-tags"><span>LinkedIn</span><span>Naukri</span><span>Indeed</span><span>Careers page</span></div><div class="u-total"><span>Live on 4 boards</span><b>38 applicants</b></div></div>
+          </article>
+          <article class="vp" data-g="1" style="--bg:url(/case/klockin/paint/lime.webp)">
+            <h3>Meetings built in</h3>
+            <p>Meetings and video calls inside the same workspace, with notes landing straight in tasks.</p>
+            <div class="vp-ui" aria-hidden="true"><div class="u-h"><b>Sprint review</b><span class="u-chip live">Live</span></div><div class="u-tiles"><i>AS</i><i>KV</i><i>NR</i><i>+5</i></div><div class="u-btn">Join call</div><div class="u-note">Notes and actions saved to tasks</div></div>
+          </article>
+          <article class="vp" data-g="2" style="--bg:url(/case/klockin/paint/slate.webp)">
+            <h3>Private by design</h3>
+            <p>Run Klockin on a local system the organisation owns. Getting in means physically reaching it and decrypting it.</p>
+            <div class="vp-ui" aria-hidden="true"><div class="u-h"><b>Klockin server</b><span class="u-chip">On premise</span></div><div class="u-row"><span>Data stored</span><em>On site</em></div><div class="u-row"><span>Analysis</span><em>On site</em></div><div class="u-row"><span>Leaves the building</span><em>Never</em></div><div class="u-note">No cloud account to break into</div></div>
+          </article>
+          <article class="vp" data-g="2" style="--bg:url(/case/klockin/paint/amber.webp)">
+            <h3>Cheaper every year</h3>
+            <p>The hardware is a one-time expense. After that, the yearly cost is close to nothing beyond the licence.</p>
+            <div class="vp-ui" aria-hidden="true"><div class="u-h"><b>Cost over five years</b><span class="u-sub">Illustrative</span></div><div class="u-chart"><div><i class="c" style="height:22%"></i><i class="l" style="height:46%"></i><span>Y1</span></div><div><i class="c" style="height:42%"></i><i class="l" style="height:50%"></i><span>Y2</span></div><div><i class="c" style="height:62%"></i><i class="l" style="height:54%"></i><span>Y3</span></div><div><i class="c" style="height:80%"></i><i class="l" style="height:58%"></i><span>Y4</span></div><div><i class="c" style="height:98%"></i><i class="l" style="height:62%"></i><span>Y5</span></div></div><div class="u-legend"><span class="c">Cloud</span><span class="l">Local system</span></div></div>
+          </article>
+          <article class="vp" data-g="2" style="--bg:url(/case/klockin/paint/tide.webp)">
+            <h3>Who is really there</h3>
+            <p>The emotion model our team trained at Metafusion could show who is engaged, who is just present and who is drifting.</p>
+            <div class="vp-ui" aria-hidden="true"><div class="u-h"><b>Room 204 · Physics</b><span class="u-chip live">Live</span></div><div class="u-stack"><i style="flex:24" class="e"></i><i style="flex:9" class="p"></i><i style="flex:4" class="d"></i></div><div class="u-row"><i class="u-dot e"></i><span>Engaged</span><em>24</em></div><div class="u-row"><i class="u-dot p"></i><span>Just present</span><em>9</em></div><div class="u-row"><i class="u-dot d"></i><span>Asleep or drifting</span><em>4</em></div></div>
+          </article>
+          <article class="vp" data-g="2" style="--bg:url(/case/klockin/paint/sage.webp)">
+            <h3>Care, early</h3>
+            <p>Over time, the same signal could flag someone who may need mental health support, early enough to help.</p>
+            <div class="vp-ui" aria-hidden="true"><div class="u-h"><b>Wellbeing</b><span class="u-sub">This month</span></div><div class="u-care"><b>2 students</b> may need a check-in</div><div class="u-row"><span>Mood trend</span><em>Dipping for 3 weeks</em></div><div class="u-btn ghost">Let the counsellor know</div></div>
+          </article>
+        </div>
+          </div>
+        </div>
+
+        <div class="wrap-wide rv goals-head">
+          <p class="eyebrow">Goals</p>
+        </div>
+        <ol class="wrap-wide horizon">
+          <li class="rv" style="--d:0"><span class="hz-tag">Now</span><h3>Everyone on campus, in one product</h3><p>Students, faculty and staff together, with fees and notices alongside attendance, as the beta clients asked.</p></li>
+          <li class="rv" style="--d:1"><span class="hz-tag">Next</span><h3>Portals for every person</h3><p>Schedules, assignments, marks and disputes for students. KPIs, tasks and goals for employees.</p></li>
+          <li class="rv" style="--d:2"><span class="hz-tag">Next</span><h3>Pay and hiring on autopilot</h3><p>Monthly payroll from attendance and performance, and job openings that publish everywhere at once.</p></li>
+          <li class="rv" style="--d:3"><span class="hz-tag">Later</span><h3>An institution that runs itself</h3><p>NLP search, agentic AI and engagement insights across centralised data, on a system the client owns.</p></li>
+        </ol>
+
+        <p class="wrap dream rv">On paper it looks too good to be true. I would still love to see it happen someday.</p>
+      </section>
+      <figure class="closer rv">
+        <img src="https://framerusercontent.com/images/Jt2t93xtnex7dVCRK6IDI8etV3c.webp?scale-down-to=2560" alt="A student and an employee, the two people Klockin serves" width="2560" height="1203" loading="lazy" />
+      </figure>
+
+      <!-- ===================== END ===================== -->
+      <section class="wrap end rv">
+        <p class="eyebrow">Thanks for scrolling</p>
+        <h2>Want the full <em>flows</em>?</h2>
+        <p>There is a lot more behind Klockin, from edge cases to every role's screens. I'm happy to walk you through it.</p>
+        <div class="ctas">
+          <a class="btn" href="https://cal.com/hiteshpalgreat/project-discovery-call" target="_blank" rel="noopener">Book a call</a>
+          <a class="btn ghost" href="mailto:hiteshpal980@gmail.com?subject=Klockin">Email me</a>
+        </div>
+        <a class="back-link" href="/">Back to the portfolio</a>
+      </section>
+    </main>
+
+    <script type="module" src="/src/case/klockin/main.ts"></script>
+  </body>
+</html>

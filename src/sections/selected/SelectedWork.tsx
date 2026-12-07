@@ -19,6 +19,9 @@ const ARROW = (
   </svg>
 )
 
+/** outside links open in a new tab; the case study pages on this site open in place */
+const ext = (href: string) => (/^https?:/.test(href) ? { target: '_blank', rel: 'noopener noreferrer' } : {})
+
 export function SelectedWork() {
   const reduced = useStore((s) => s.reducedMotion)
   const section = useRef<HTMLElement>(null)
@@ -369,7 +372,7 @@ export function SelectedWork() {
           {SELECTED.map((p, i) => (
             <article className={`sel-panel sel-proj sel-${p.layout}`} key={p.title} aria-label={p.title}>
               <span className="sel-arc" aria-hidden="true" />
-              <a className="sel-media" href={p.href} target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden="true" draggable={false}>
+              <a className="sel-media" href={p.href} {...ext(p.href)} tabIndex={-1} aria-hidden="true" draggable={false}>
                 <img src={p.img} alt="" loading="lazy" draggable={false} />
               </a>
               <div className="sel-meta">
@@ -378,7 +381,7 @@ export function SelectedWork() {
               </div>
               <h3 className="sel-title">{p.title}</h3>
               <p className="sel-blurb">{p.blurb}</p>
-              <a className="sel-pill" href={p.href} target="_blank" rel="noopener noreferrer" draggable={false}>
+              <a className="sel-pill" href={p.href} {...ext(p.href)} draggable={false}>
                 {p.linkLabel}
                 {ARROW}
               </a>

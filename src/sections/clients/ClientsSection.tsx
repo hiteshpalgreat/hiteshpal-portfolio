@@ -144,17 +144,22 @@ export function ClientsSection() {
       g.translate(-OTTRLY_NOSE.x, -OTTRLY_NOSE.y)
       g.lineJoin = 'round'
       g.lineCap = 'round'
-      g.lineWidth = 2.6 / unit
+      // twice the visible width: the path clips it, so only the inner half shows (an inside stroke)
+      g.lineWidth = 5.2 / unit
       g.fillStyle = MARK_INK
       g.strokeStyle = MARK_INK
       // the outline draws on stroke by stroke at full strength (whiskers a little after the face)
-      // and stays until the fill is complete; the fill fades in over it
+      // and stays until the fill is complete; the fill fades in over it. Because the stroke sits
+      // inside each shape, the finished fill covers it exactly, so nothing jumps when it goes.
       paths.forEach((p, i) => {
         const local = clamp(draw * 1.25 - (i >= 3 ? 0.25 : 0))
         if (local > 0 && fill < 1) {
           g.globalAlpha = 1
+          g.save()
+          g.clip(p)
           g.setLineDash([lengths[i] * local, lengths[i]])
           g.stroke(p)
+          g.restore()
         }
       })
       g.setLineDash([])

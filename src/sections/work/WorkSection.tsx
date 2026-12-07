@@ -191,7 +191,7 @@ export function WorkSection() {
             {cat.title}
           </h2>
           <p className="works-sub">{cat.sub}</p>
-          <a className="works-btn" href={cat.href}>
+          <a className="works-btn" href={cat.href} target="_blank" rel="noopener noreferrer">
             View all
             <svg className="ico" viewBox="0 0 16 16" aria-hidden="true">
               <path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />

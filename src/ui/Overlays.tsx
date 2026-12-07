@@ -203,6 +203,20 @@ export function Welcome() {
       '+=1.6',
     )
     tl.set(el, { opacity: 0 })
+
+    // scrolling on out of the room cuts it short: the greeting clears in a quarter second instead of waiting out its hold
+    const onScroll = () => {
+      if (window.scrollY < window.innerHeight * 0.15) return
+      cleanup()
+      tl.kill()
+      gsap.to(letters, { opacity: 0, filter: 'blur(8px)', duration: 0.25, ease: 'power1.out', overwrite: true })
+      gsap.to(el, { opacity: 0, duration: 0.25, delay: 0.05 })
+    }
+    const cleanup = () => window.removeEventListener('scroll', onScroll)
+    window.addEventListener('scroll', onScroll, { passive: true })
+    tl.eventCallback('onComplete', cleanup)
+    onScroll()
+    return cleanup
   }, [stage])
   const text = 'Welcome to my headspace'
   return (
