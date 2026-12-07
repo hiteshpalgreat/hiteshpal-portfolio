@@ -83,7 +83,7 @@
   translate: calc(var(--d, 0) * 2.4vw) 0;
 }
 .sel-num { color: var(--sel-accent); }
-.sel-blurb { position: absolute; margin: 0; width: min(32ch, 26vw); font-size: 15px; line-height: 1.5; color: var(--sel-dim); }
+.sel-blurb { position: absolute; margin: 0; width: var(--blurb-w, min(32ch, 26vw)); font-size: 15px; line-height: 1.5; color: var(--sel-dim); }
 
 /* the outlined oval pill resting on the line */
 .sel-pill {
@@ -124,7 +124,7 @@ a.sel-pill:hover, a.sel-pill:focus-visible { background: var(--sel-accent); bord
 .sel-above .sel-blurb { left: 50%; top: calc(50% + 48px); }
 
 /* --- picture below the line */
-.sel-below .sel-media { left: 52%; top: calc(50% + 28px); width: 42%; aspect-ratio: 16 / 9.5; max-height: 44%; }
+.sel-below .sel-media { left: var(--media-left, 52%); top: calc(50% + 28px); width: 42%; aspect-ratio: 16 / 9.5; max-height: 44%; }
 .sel-below .sel-title { left: 6%; --title-w: 44%; }
 .sel-below .sel-meta { left: 8%; top: 9%; }
 .sel-below .sel-pill { left: 8%; }

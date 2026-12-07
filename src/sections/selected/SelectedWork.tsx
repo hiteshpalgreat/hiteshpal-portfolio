@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { useStore } from '../../store'
 import { scrollToY } from '../../smoothScroll'
 import { SELECTED, SELECTED_ARCHIVE, SELECTED_INTRO, SELECTED_LABEL } from './selectedConfig'
@@ -370,7 +370,7 @@ export function SelectedWork() {
           </div>
 
           {SELECTED.map((p, i) => (
-            <article className={`sel-panel sel-proj sel-${p.layout}`} key={p.title} aria-label={p.title}>
+            <article className={`sel-panel sel-proj sel-${p.layout}`} key={p.title} aria-label={p.title} style={p.tune as CSSProperties | undefined}>
               <span className="sel-arc" aria-hidden="true" />
               <a className="sel-media" href={p.href} {...ext(p.href)} tabIndex={-1} aria-hidden="true" draggable={false}>
                 <img src={p.img} alt="" loading="lazy" draggable={false} />

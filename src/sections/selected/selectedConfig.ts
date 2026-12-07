@@ -17,6 +17,11 @@ export type SelectedProject = {
   href: string
   linkLabel: string
   layout: 'above' | 'below' | 'circle'
+  /**
+   * optional fine-tuning for one panel. --media-left moves the picture (for 'below', a short title
+   * leaves a gap, so the picture slides closer); --blurb-w sets the width of the words under the line
+   */
+  tune?: { '--media-left'?: string; '--blurb-w'?: string }
 }
 
 export const SELECTED_LABEL = { index: '03', text: 'Selected work' }
@@ -45,31 +50,23 @@ export const SELECTED: SelectedProject[] = [
     layout: 'above',
   },
   {
-    title: 'Gold Ahoy',
-    kicker: 'iGaming platform',
-    blurb: 'Complete rebranding across website, game skins, OOH, meta ads, and ongoing promotional creative for a live iGaming platform.',
-    img: '/work/selected/gold-ahoy.webp',
-    href: 'https://canva.link/1hke7sswwwi3af1',
-    linkLabel: 'View project',
-    layout: 'below',
-  },
-  {
-    title: 'POCSO Awareness',
-    kicker: 'Arunachal Pradesh Police',
-    blurb: 'AI-generated awareness film series for Arunachal Pradesh Police, with full ownership across script, character design, and video production.',
-    img: '/work/selected/pocso-awareness.webp',
-    href: 'https://hiteshpalgreat.framer.website/pocso-awareness',
-    linkLabel: 'View case study',
-    layout: 'above',
-  },
-  {
     title: 'Klockin',
     kicker: 'SaaS product',
     blurb: 'A facial recognition attendance platform I led from pitch to launch: product strategy, UX, UI and a 5-tier role system, shipped as an MVP in 2 weeks.',
     img: '/work/selected/klockin.webp',
     href: '/klockin/',
     linkLabel: 'View case study',
-    layout: 'circle',
+    layout: 'below',
+    tune: { '--media-left': '40%' },
+  },
+  {
+    title: 'Gold Ahoy',
+    kicker: 'iGaming platform',
+    blurb: 'Complete rebranding across website, game skins, OOH, meta ads, and ongoing promotional creative for a live iGaming platform.',
+    img: '/work/selected/gold-ahoy.webp',
+    href: 'https://canva.link/1hke7sswwwi3af1',
+    linkLabel: 'View project',
+    layout: 'above',
   },
   {
     title: 'Okto',
@@ -79,5 +76,15 @@ export const SELECTED: SelectedProject[] = [
     href: 'https://www.behance.net/gallery/197167795/Okto-App-UIUX-Case-Study-Promo-Video',
     linkLabel: 'View on Behance',
     layout: 'below',
+    tune: { '--media-left': '33%', '--blurb-w': '210px' },
+  },
+  {
+    title: 'POCSO Awareness',
+    kicker: 'Arunachal Pradesh Police',
+    blurb: 'AI-generated awareness film series for Arunachal Pradesh Police, with full ownership across script, character design, and video production.',
+    img: '/work/selected/pocso-awareness.webp',
+    href: 'https://hiteshpalgreat.framer.website/pocso-awareness',
+    linkLabel: 'View case study',
+    layout: 'above',
   },
 ]
