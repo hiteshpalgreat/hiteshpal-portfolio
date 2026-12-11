@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>Email signature · Hitesh Pal</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f4f1ee; font-family: Inter, Arial, Helvetica, sans-serif; color: #120b16; }
+  main { width: min(640px, 92vw); }
+  h1 { font-size: 15px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #8a8187; margin: 0 0 18px; }
+  .card { background: #fff; border-radius: 18px; padding: 32px; box-shadow: 0 20px 50px -24px rgba(18, 11, 22, 0.25); }
+  .actions { display: flex; gap: 12px; align-items: center; margin-top: 22px; flex-wrap: wrap; }
+  button { all: unset; cursor: pointer; padding: 12px 22px; border-radius: 99px; background: #120b16; color: #fff; font-weight: 600; font-size: 14px; }
+  button:hover { background: #ff598b; color: #120b16; }
+  .ok { font-size: 13px; color: #3d7d1c; opacity: 0; transition: opacity 0.3s; }
+  .ok.on { opacity: 1; }
+  ol { margin: 26px 0 0; padding-left: 20px; font-size: 14px; line-height: 1.7; color: #4a434c; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Email signature</h1>
+  <div class="card">
+    <!-- SIGNATURE START: everything inside #sig is what gets copied into Gmail -->
+    <div id="sig">
+      <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;">
+        <tr>
+          <td style="padding:0 16px 0 0;vertical-align:middle;">
+            <a href="https://hiteshpalgreat.vercel.app" style="text-decoration:none;"><img src="https://hiteshpalgreat.vercel.app/signature/hitesh-mark.gif" width="88" height="48" alt="Hitesh Pal" style="display:block;border:0;width:88px;height:48px;" /></a>
+          </td>
+          <td style="padding:2px 0 2px 16px;vertical-align:middle;border-left:2px solid #ff598b;">
+            <div style="font-size:16px;line-height:20px;font-weight:bold;color:#120b16;">Hitesh Pal</div>
+            <div style="font-size:13px;line-height:18px;color:#5b5560;padding-top:2px;">Visual Communication Designer · Product, Brand, Motion &amp; 3D</div>
+            <div style="font-size:12px;line-height:18px;padding-top:8px;color:#9a9198;">
+              <a href="https://hiteshpalgreat.vercel.app" style="color:#d6336c;text-decoration:none;font-weight:bold;">Portfolio</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/hiteshpalgreat" style="color:#d6336c;text-decoration:none;font-weight:bold;">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.instagram.com/hiteshpalgreat" style="color:#d6336c;text-decoration:none;font-weight:bold;">Instagram</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://cal.com/hiteshpalgreat/project-discovery-call" style="color:#d6336c;text-decoration:none;font-weight:bold;">Book a call</a>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </div>
+    <!-- SIGNATURE END -->
+    <div class="actions">
+      <button id="copy">Copy signature</button>
+      <span class="ok" id="ok">Copied. Now paste it into Gmail.</span>
+    </div>
+  </div>
+  <ol>
+    <li>Click <b>Copy signature</b>.</li>
+    <li>In Gmail, open <b>Settings</b> (the gear) → <b>See all settings</b> → <b>General</b> → <b>Signature</b> → <b>Create new</b>.</li>
+    <li>Click in the signature box and paste with <b>Ctrl + V</b>.</li>
+    <li>Under <b>Signature defaults</b>, pick it for new emails and replies, then click <b>Save changes</b> at the bottom.</li>
+  </ol>
+</main>
+<script>
+  document.getElementById('copy').addEventListener('click', async () => {
+    const node = document.getElementById('sig')
+    const html = node.innerHTML
+    try {
+      await navigator.clipboard.write([new ClipboardItem({
+        'text/html': new Blob([html], { type: 'text/html' }),
+        'text/plain': new Blob([node.innerText], { type: 'text/plain' }),
+      })])
+    } catch {
+      // older browsers: select it and copy
+      const r = document.createRange(); r.selectNodeContents(node)
+      const s = getSelection(); s.removeAllRanges(); s.addRange(r); document.execCommand('copy'); s.removeAllRanges()
+    }
+    const ok = document.getElementById('ok'); ok.classList.add('on'); setTimeout(() => ok.classList.remove('on'), 2500)
+  })
+</script>
+</body>
+</html>
